@@ -3,5 +3,10 @@
         "package": "frailtyHLnew",
         "url": "https://github.com/guidetuanhp/frailtyHLnew",
         "branch": "main"
+    },
+    {
+        "package": "frailtynew3",
+        "url": "https://github.com/guidetuanhp/frailtynew3",
+        "branch": "main"
     }
 ]
