@@ -8,5 +8,10 @@
         "package": "frailtynew3",
         "url": "https://github.com/guidetuanhp/frailtynew3",
         "branch": "main"
+    },
+    {
+        "package": "frailtyHL",
+        "url": "https://github.com/guidetuanhp/frailtyHL",
+        "branch": "main"
     }
 ]
